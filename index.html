@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>师姐的专属转盘</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- 顶部装饰 -->
+    <div class="top-deco">
+      <span class="deco-emoji">🌸</span>
+      <span class="deco-emoji">💕</span>
+      <span class="deco-emoji">🌸</span>
+    </div>
+
+    <!-- 标题 -->
+    <div class="title-area">
+      <h1 class="main-title">师姐的专属转盘</h1>
+      <p class="sub-title">✨ 任何惩罚小小都必须认真执行哦 ✨</p>
+    </div>
+
+    <!-- 九宫格转盘 -->
+    <div class="grid-container">
+      <div class="grid" id="grid">
+        <!-- 8个惩罚格子 + 1个中央按钮，由JS渲染 -->
+      </div>
+    </div>
+
+    <!-- 结果展示 -->
+    <div class="result-area" id="resultArea">
+      <div class="result-card" id="resultCard">
+        <div class="result-emoji" id="resultEmoji"></div>
+        <div class="result-text" id="resultText">点击中央按钮开始抽取惩罚！</div>
+      </div>
+    </div>
+
+    <!-- 底部装饰 -->
+    <div class="bottom-deco">
+      <span>💖 乖乖认罚，师姐最大 💖</span>
+    </div>
+
+    <footer>
+      <p>由 <a href="https://with.woa.com/" style="color: #8A2BE2;" target="_blank">With</a> 通过自然语言生成</p>
+    </footer>
+  </div>
+
+  <!-- 结果弹窗 -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box">
+      <div class="modal-emoji" id="modalEmoji"></div>
+      <div class="modal-title">🎉 抽中了！</div>
+      <div class="modal-result" id="modalResult"></div>
+      <div class="modal-desc" id="modalDesc"></div>
+      <button class="modal-btn" id="modalBtn">好的，认罚！💪</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
